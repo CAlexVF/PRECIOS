@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "PRECIOS",
+    "slug": "precios",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "mx.abarrotes.precios",
+      "permissions": [
+        "android.permission.CAMERA"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La app usa tus fotos para leer la factura del proveedor."
+        }
+      ],
+      "expo-status-bar",
+      "expo-sharing",
+      "expo-secure-store",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": false
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7ecd7cce-da6d-44b6-998b-7bd2cb521192"
+      }
+    },
+    "owner": "pixevoid25s-team"
+  }
+}
